@@ -73,3 +73,4 @@ See `.env.example` for the full list. At minimum the service needs:
 - `ANTHROPIC_API_KEY` — LLM provider key (or use AWS Bedrock; see `config.py`)
 - `AWS_REGION` — Region for SES + S3
 - `SES_FROM_ADDRESS` — Verified sender for outbound borrower email
+# saaf-underwriting-platform
