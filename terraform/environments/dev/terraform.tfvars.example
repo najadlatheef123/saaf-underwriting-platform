@@ -1,0 +1,31 @@
+# Copy to terraform.tfvars and fill in required values before running terraform plan.
+
+aws_region  = "us-east-1"
+application = "saaf"
+environment = "dev"
+
+owner       = "platform-team"
+repository  = "https://github.com/example/saaf-underwriting-platform"
+cost_center = "engineering"
+
+vpc_cidr           = "10.0.0.0/16"
+single_nat_gateway = true
+
+acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+
+# Optional in dev — leave empty until you have an image to deploy.
+container_image    = ""
+ecr_repository_arn = null
+
+ecs_cpu           = 512
+ecs_memory        = 1024
+ecs_desired_count = 1
+ecs_min_capacity  = 1
+ecs_max_capacity  = 4
+
+rds_instance_class      = "db.t4g.small"
+rds_multi_az            = false
+rds_deletion_protection = false
+rds_skip_final_snapshot = true
+
+# github_repository = "org/saaf-underwriting-platform"

@@ -1,0 +1,22 @@
+# Copy to terraform.tfvars and fill in required values.
+
+aws_region  = "us-east-1"
+application = "saaf"
+environment = "prod"
+
+owner       = "platform-team"
+repository  = "https://github.com/example/saaf-underwriting-platform"
+cost_center = "engineering"
+
+vpc_cidr           = "10.1.0.0/16"
+single_nat_gateway = false
+
+acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+container_image    = "123456789012.dkr.ecr.us-east-1.amazonaws.com/saaf-underwriting-agent:1.0.0"
+ecr_repository_arn = "arn:aws:ecr:us-east-1:123456789012:repository/saaf-underwriting-agent"
+
+encrypt_cloudwatch_logs = true
+s3_enable_versioning      = true
+alb_deletion_protection   = true
+
+# github_repository = "org/saaf-underwriting-platform"
